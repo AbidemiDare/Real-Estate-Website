@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import React from "react";
+// import SearchBar from "../components/SearchBar";
 
 const propertiesData = [
   {
@@ -76,107 +77,9 @@ const Properties = () => {
           </div>
         ))}
       </div>
-
       {/* End of properties */}
     </div>
   );
 };
 
 export default Properties;
-
-// "use client";
-
-// import Image from "next/image";
-// import React from "react";
-
-// const Properties = () => {
-//   return (
-//     <div className="w-full bg-[#ffffff]/95 py-12 px-4">
-//       <div className="mb-12 lg:mb-16">
-//         <h2 className="text-black text-center font-bold text-[24px]">
-//           Properties
-//         </h2>
-//         <div className="w-full max-w-[100px] h-[5px] rounded-full bg-black mx-auto"></div>
-//       </div>
-
-//       {/* property details */}
-//       <div className="w-full flex flex-wrap flex-col lg:flex-row gap-y-6 items-center lg:max-w-5xl mx-auto">
-//         {/* Single property */}
-//         <div className=" bg-white w-full max-w-[320px] mx-auto shadow-sm rounded-lg">
-//           {/* Property Image */}
-//           <Image
-//             src="/propertyOne.jpg"
-//             alt="property image"
-//             width={150}
-//             height={150}
-//             className=" w-full rounded-t-lg"
-//           />
-//           <div className="p-2.5">
-//             <h3 className="text-[14px] lg:text-[16px] font-medium text-[#000000]">
-//               Spacious 3-Bedroom Flat featuring an elegant master bedroom with
-//               modern décor, large windows for natural lighting, fully
-//               air-conditioned rooms, swimming pool and a serene environment.
-//             </h3>
-//             <h4 className="font-bold py-2 text-black text-[20px]">$450,000</h4>
-
-//             <button className="bg-[#FFD700] px-4 py-2.5 rounded-3xl h-12 text-black font-bold text-[16px]">
-//               Learn More
-//             </button>
-//           </div>
-//         </div>
-//         {/* End of single property */}
-//         {/* Single property */}
-//         <div className=" bg-white w-full max-w-[320px] mx-auto shadow-sm rounded-lg">
-//           {/* Property Image */}
-//           <Image
-//             src="/propertyOne.jpg"
-//             alt="property image"
-//             width={150}
-//             height={150}
-//             className="w-full rounded-t-lg"
-//           />
-//           <div className="p-2.5">
-//             <h3 className="text-[14px] lg:text-[16px] font-medium text-[#000000]">
-//               Spacious 3-Bedroom Flat featuring an elegant master bedroom with
-//               modern décor, large windows for natural lighting, fully
-//               air-conditioned rooms, swimming pool and a serene environment.
-//             </h3>
-//             <h4 className="font-bold py-2 text-black text-[20px]">$450,000</h4>
-
-//             <button className="bg-[#FFD700] px-4 py-2.5 rounded-3xl h-12 text-black font-bold text-[16px]">
-//               Learn More
-//             </button>
-//           </div>
-//         </div>
-//         {/* End of single property */}
-//         {/* Single property */}
-//         <div className=" bg-white w-full max-w-[320px] mx-auto shadow-sm rounded-lg">
-//           {/* Property Image */}
-//           <Image
-//             src="/propertyOne.jpg"
-//             alt="property image"
-//             width={150}
-//             height={150}
-//             className="w-full rounded-t-lg"
-//           />
-//           <div className="p-2.5">
-//             <h3 className="text-[14px] lg:text-[16px] font-medium text-[#000000]">
-//               Spacious 3-Bedroom Flat featuring an elegant master bedroom with
-//               modern décor, large windows for natural lighting, fully
-//               air-conditioned rooms, swimming pool and a serene environment.
-//             </h3>
-//             <h4 className="font-bold py-2 text-black text-[20px]">$450,000</h4>
-
-//             <button className="bg-[#FFD700] px-4 py-2.5 rounded-3xl h-12 text-black font-bold text-[16px]">
-//               Learn More
-//             </button>
-//           </div>
-//         </div>
-//         {/* End of single property */}
-//       </div>
-//       {/* End of property details */}
-//     </div>
-//   );
-// };
-
-// export default Properties;
