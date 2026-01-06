@@ -32,7 +32,10 @@ const agentsData = [
 
 const Agents = () => {
   return (
-    <div className="w-full bg-white py-16 px-4">
+    <section
+      className="scroll-mt-28 md:scroll-mt-24 w-full bg-white py-16 px-4"
+      id="Agents"
+    >
       {/* Heading */}
       <div className="mb-16">
         <h2 className="text-black text-center font-bold text-[28px]">
@@ -75,7 +78,7 @@ const Agents = () => {
           </div>
         ))}
       </div>
-    </div>
+    </section>
   );
 };
 

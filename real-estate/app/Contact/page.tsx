@@ -1,9 +1,40 @@
 "use client";
-import React from "react";
+import React, { useState } from "react";
+import { toast } from "react-toastify";
 
 const Contact = () => {
+  const [result, setResult] = useState("");
+
+  const onSubmit = async (event) => {
+    event.preventDefault();
+    setResult("Sending....");
+    const formData = new FormData(event.target);
+
+    formData.append("access_key", "eeea3331-c061-448e-97a9-b2b9b64d96ec");
+
+    const response = await fetch("https://api.web3forms.com/submit", {
+      method: "POST",
+      body: formData,
+    });
+
+    const data = await response.json();
+
+    if (data.success) {
+      setResult("");
+      toast.success("Form Submiited Successfully");
+      event.target.reset();
+    } else {
+      console.log("Error", data);
+      toast.error(data.message);
+      setResult("");
+    }
+  };
+
   return (
-    <div className="w-full py-16 bg-white">
+    <section
+      className="scroll-mt-28 md:scroll-mt-24 w-full py-16 bg-white"
+      id="Contact"
+    >
       {/* Heading */}
       <div className="mb-6 lg:mb-14">
         <h2 className="text-black text-center font-bold text-[28px]">
@@ -95,13 +126,14 @@ const Contact = () => {
             Send a Message
           </h2>
 
-          <form className="flex flex-col gap-y-5">
+          <form onSubmit={onSubmit} className="flex flex-col gap-y-5">
             {/* Name */}
             <div className="flex flex-col gap-y-2">
               <label className="text-black font-medium">Full Name</label>
               <input
+                name="name"
                 type="text"
-                className="border border-black rounded-lg pl-4 py-3 placeholder-gray-500 focus:ring-1 focus:ring-[#FFD700] focus:border-[#FFD700] text-black outline-none"
+                className="border border-black/80 rounded-lg pl-4 py-3 placeholder-gray-500 focus:ring-1 focus:ring-black focus:border-black text-black outline-none"
                 placeholder="Enter your name..."
               />
             </div>
@@ -111,27 +143,30 @@ const Contact = () => {
               <label className="text-black font-medium">Email Address</label>
               <input
                 type="email"
-                className="border border-black rounded-lg pl-4 py-3 placeholder-gray-500 focus:ring-1 focus:ring-[#FFD700] focus:border-[#FFD700] text-black outline-none"
+                name="email"
+                className="border border-black/80 rounded-lg pl-4 py-3 placeholder-gray-500 focus:ring-1 focus:ring-black focus:border-black text-black outline-none"
                 placeholder="Enter your email..."
               />
             </div>
 
-            {/* Subject */}
+            {/* Subject
             <div className="flex flex-col gap-y-2">
               <label className="text-black font-medium">Subject</label>
               <input
                 type="text"
-                className="border border-black rounded-lg pl-4 py-3 placeholder-gray-500 focus:ring-1 focus:ring-[#FFD700] focus:border-[#FFD700] outline-none text-black"
+                name="Subject"
+                className="border border-black rounded-lg pl-4 py-3 placeholder-gray-500 focus:ring-1 focus:ring-black focus:border-black outline-none text-black"
                 placeholder="What's your message about?"
               />
-            </div>
+            </div> */}
 
             {/* Message */}
             <div className="flex flex-col gap-y-2">
               <label className="text-black font-medium">Message</label>
               <textarea
                 rows={4}
-                className="border border-black rounded-lg p-4 placeholder-gray-500 focus:ring-1 focus:ring-[#FFD700] focus:border-[#FFD700] text-black outline-none"
+                name="Message"
+                className="border border-black/80 rounded-lg p-4 placeholder-gray-500 focus:ring-1 focus:ring-black focus:border-black text-black outline-none"
                 placeholder="Write your message..."
               ></textarea>
             </div>
@@ -141,12 +176,12 @@ const Contact = () => {
               className="w-full mt-4 max-w-[220px] mx-auto text-[16px] font-medium cursor-pointer bg-[#FFD700] rounded-lg text-black px-4 py-3 h-14 
               hover:bg-[#e6c200] transition-all duration-200"
             >
-              Submit
+              {result ? result : "Send Message"}
             </button>
           </form>
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 

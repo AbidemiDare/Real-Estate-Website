@@ -1,16 +1,20 @@
 "use client";
 
-import Image from "next/image";
-import Link from "next/link";
 import Hero from "../components/Hero";
 import Navbar from "../components/Navbar";
+import WhatsAppButton from "../components/whatsappButton";
 
 const Home = () => {
   return (
-    <div className="h-screen w-full">
-      <Navbar />
-      <Hero />
-    </div>
+    <section id="Home" className="min-h-screen relative w-full">
+      <div className="absolute inset-0 w-full bg-linear-to-br from-black/80 via-black/50 bg-black lg:bg-[url('/real2.jpg')] bg-cover bg-center bg-no-repeat">
+        <div className="relative inset-0 bg-linear-to-br from-black/70 via-black/50 to-transparent">
+          <Navbar />
+          <Hero />
+          <WhatsAppButton />
+        </div>
+      </div>
+    </section>
   );
 };
 

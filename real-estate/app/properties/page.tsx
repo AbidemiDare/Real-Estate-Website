@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import React from "react";
-// import SearchBar from "../components/SearchBar";
+// import { motion } from "framer-motion";
 
 const propertiesData = [
   {
@@ -30,7 +30,10 @@ const propertiesData = [
 
 const Properties = () => {
   return (
-    <div className="w-full bg-[#ffffff]/95 py-16 px-4">
+    <section
+      className="scroll-mt-28 md:scroll-mt-24 w-full bg-[#ffffff]/95 py-16 px-4"
+      id="properties"
+    >
       {/* Heading */}
       <div className="mb-16">
         <h2 className="text-black text-center font-bold text-[28px]">
@@ -78,7 +81,7 @@ const Properties = () => {
         ))}
       </div>
       {/* End of properties */}
-    </div>
+    </section>
   );
 };
 

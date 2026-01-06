@@ -1,29 +1,29 @@
 "use client";
 
 import React from "react";
-import FilterBtn from "./FilterBtn";
+// import FilterBtn from "./FilterBtn";
 
 const Hero = () => {
   return (
     <div>
       {/* hero section */}
-      <div className="w-full max-w-[320px] sm:max-w-[700px] mx-auto pt-48">
+      <div className="w-full max-w-[320px] sm:max-w-[700px] mx-auto pt-64 lg:pt-56">
         <div className="mb-16">
           {/* Hero header */}
           <div className="">
-            <h1 className="text-[32px] lg:text-[48px] text-center leading-9 lg:leading-10 text-white font-bold">
+            <h1 className="text-[32px] lg:text-[48px] text-center leading-9 lg:leading-11 text-white font-bold">
               Find Your Dream Home Here
             </h1>
           </div>
           {/* Hero sub-header */}
           <div>
-            <h3 className="w-full text-white/50 text-center font-normal lg:mb-2 max-w-[260px] mx-auto text-[16px] py-4 leading-6 lg:leading-8 lg:text-[24px] lg:max-w-[500px]">
+            <h3 className="w-full text-white/50 text-center font-normal lg:mb-2 max-w-[260px] mx-auto text-[16px] py-2 leading-6 lg:leading-8 lg:text-[24px] lg:max-w-[500px]">
               Browse thousands of houses, apartments, and lands for rent and
               sale
             </h3>
           </div>
 
-          <FilterBtn />
+          {/* <FilterBtn /> */}
 
           <button className="w-full max-w-[180px] lg:max-w-[220px] grid place-items-center mx-auto font-medium text-[16px] bg-[#FFD700] rounded-lg text-black px-4 py-2 h-14">
             Explore properties
