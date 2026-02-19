@@ -9,6 +9,7 @@ const Navbar = () => {
   const [open, setOpen] = useState(false);
   const [showAuth, setShowAuth] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [active, setActive] = useState("");
 
   const removeNavHeader = () => {
     setShowNavHeader(false);
@@ -57,44 +58,7 @@ const Navbar = () => {
 
   return (
     <div>
-      <div className="w-full lg:hidden fixed top-0 left-0 right-0 z-1000 shadow-[0_4px_4px_#0a0a0a]  transition-all bg-black duration-300 ease-in-out backdrop-blur-md">
-        {showNavHeader && (
-          <div className="w-full flex justify-center items-center bg-black/80 text-black">
-            <div className="flex justify-between gap-x-8 items-center py-4">
-              <p className="text-center font-medium text-white/50 text-[14px]">
-                <i>
-                  To explore our <b>properties</b>...{" "}
-                </i>
-                <Link
-                  href="/auth/register"
-                  className="underline cursor-pointer"
-                >
-                  Sign up now
-                </Link>
-              </p>
-
-              <button>
-                <svg
-                  onClick={removeNavHeader}
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  className="text-red-500 w-6 h-6 mt-1"
-                >
-                  <path d="M18 6 6 18" />
-                  <path d="m6 6 12 12" />
-                </svg>
-              </button>
-            </div>
-          </div>
-        )}
-
+      <div className="w-full lg:hidden fixed top-0 left-0 right-0 z-1000 shadow-[0_4px_4px_#0a0a0a] transition-all bg-black duration-300 ease-in-out backdrop-blur-md">
         {/* Logo */}
         <div className="flex items-center justify-between px-4 -mt-4">
           <Link href="/" className="cursor-pointer">
@@ -129,12 +93,12 @@ const Navbar = () => {
         {open && <MenuBar open={open} showMenu={showMenu} />}
       </div>
 
-      {/* Desktop Navigation links */}
+      {/* Desktop Navigation links */}        
       <div
         className={`w-full hidden lg:flex items-center justify-center gap-x-40 lg:fixed lg:top-0 lg:left-0 lg:right-0 lg:z-50 lg:bg-none ${
           scrolled
-            ? "lg:bg-black/90 lg:backdrop-blur-md shadow-md"
-            : "bg-transparent"
+          ? "lg:bg-black/90 lg:backdrop-blur-md shadow-md"
+          : "bg-transparent"
         }`}
       >
         {/* Logo */}
@@ -147,58 +111,29 @@ const Navbar = () => {
         {/* Navigation links */}
         <nav>
           <ul className="flex items-center gap-x-9">
-            <li>
+          {["Home", "About", "properties", "Agents", "Contact"].map((item) => (
+            <li key={item}>
               <Link
-                href="#Home"
-                className="text-white hover:text-[#FFD700] text-[16px] font-medium transition duration-300 ease-in-out"
-              >
-                Home
+                href={`#${item}`}
+                onClick={() => setActive(item)}
+                className={`text-white/50 hover:text-[#FFD700] text-[16px] font-medium transition duration-300 ease-in-out"
+                ${active === item ? 'text-[#FFD700]' : "text-white/50 hover:text-[#FFD700]"} `}>
+                {item}
               </Link>
             </li>
-            <li>
-              <Link
-                href="#About"
-                className="text-white/50 cursor-pointer hover:text-[#FFD700] text-[16px] font-medium transition duration-300 ease-in-out"
-              >
-                About
-              </Link>
-            </li>
-            <li>
-              <Link
-                href="#properties"
-                className="text-white/50 cursor-pointer hover:text-[#FFD700] text-[16px] font-medium transition duration-300 ease-in-out"
-              >
-                Properties
-              </Link>
-            </li>
-            <li>
-              <Link
-                href="#Agents"
-                className="text-white/50 cursor-pointer hover:text-[#FFD700] text-[16px] font-medium transition duration-300 ease-in-out"
-              >
-                Agents
-              </Link>
-            </li>
-            <li>
-              <Link
-                href="#Contact"
-                className="text-white/50 cursor-pointer hover:text-[#FFD700] text-[16px] font-medium transition duration-300 ease-in-out"
-              >
-                Contact
-              </Link>
-            </li>
+            ))}
           </ul>
         </nav>
 
         {/* Nav button */}
         <div>
           <button
-            className="bg-[#FFD700] hover:bg-[#FFD700]/90 cursor-pointer text-[#000000] px-3 h-16 w-40 rounded-[62px] py-2.5 hover:scale-105 transition duration-300 ease-in-out"
-            onClick={displayAuthPage}
+          className="bg-[#FFD700] hover:bg-[#FFD700]/90 cursor-pointer text-[#000000] px-3 h-16 w-40 rounded-[62px] py-2.5 hover:scale-105 transition duration-300 ease-in-out"
+          onClick={displayAuthPage}
           >
-            Get started
+          Get started
           </button>
-        </div>
+          </div>
       </div>
       {showAuth && (
         <Register showAuth={showAuth} displayAuthPage={displayAuthPage} />

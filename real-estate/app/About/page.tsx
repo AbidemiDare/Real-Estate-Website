@@ -14,10 +14,10 @@ const About = () => {
           <h2 className="text-black text-center font-bold text-[24px]">
             About the CEO
           </h2>
-          <div className="w-[100px] h-[5px] rounded-full bg-black mx-auto"></div>
+          <div className="w-25 h-1.25 rounded-full bg-black mx-auto"></div>
         </div>
 
-        <div className="w-full lg:flex items-center justify-between lg:gap-x-12 lg:max-w-5xl mx-auto">
+        <div className="w-full lg:flex items-start justify-between lg:gap-x-12 lg:max-w-5xl mx-auto">
           <div className="mb-8 lg:mb-0">
             <p className="text-black/80 leading-8 lg:leading-8 text-[16px] lg:text-[14px] lg:max-w-[500px]">
               Rapha Homes & Properties was built on a vision of excellence,
@@ -59,9 +59,9 @@ const About = () => {
             <Image
               src="/ceo.jpg"
               alt="ceo image"
-              width={160}
-              height={160}
-              className="h-40 w-40 lg:w-[320px] max-w-[320px] lg:h-[360px] object-cover rounded-lg"
+              width={360}
+              height={280}
+              className="lg:w-90 lg:h-100 object-cover rounded-lg"
             />
           </div>
         </div>

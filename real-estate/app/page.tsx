@@ -6,13 +6,13 @@ import Contact from "./Contact/page";
 import Footer from "./Footer/page";
 import Home from "./Home/page";
 import Properties from "./properties/page";
-import { ToastContainer } from "react-toastify";
+// import { ToastContainer } from "react-toastify";
 
 export default function Page() {
   return (
     <div>
       {/* <Login /> */}
-      <ToastContainer />
+      {/* <ToastContainer3 /> */}
       <Home />
       <About />
       <Properties />

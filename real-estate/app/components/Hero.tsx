@@ -7,8 +7,8 @@ const Hero = () => {
   return (
     <div>
       {/* hero section */}
-      <div className="w-full max-w-[320px] sm:max-w-[700px] mx-auto pt-64 lg:pt-56">
-        <div className="mb-16">
+      <div className="w-full max-w-[320px] sm:max-w-[700px] mx-auto pt-56 lg:pt-56">
+        <div className="mb-24">
           {/* Hero header */}
           <div className="">
             <h1 className="text-[32px] lg:text-[48px] text-center leading-9 lg:leading-11 text-white font-bold">

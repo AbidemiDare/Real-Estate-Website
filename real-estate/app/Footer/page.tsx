@@ -1,5 +1,7 @@
 import React from "react";
 import Image from "next/image";
+import { FaXTwitter } from "react-icons/fa6";
+import Link from "next/link";
 
 const Footer = () => {
   return (
@@ -12,7 +14,7 @@ const Footer = () => {
             <Image
               src="/rapha.jpg"
               alt="rapha logo"
-              width={120}
+              width={360}
               height={120}
               className="w-full max-w-40 h-auto mb-4"
             />
@@ -126,17 +128,20 @@ const Footer = () => {
               </svg>
 
               {/* Twitter */}
-              <svg
+              {/* <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="26"
                 height="26"
                 fill="none"
                 stroke="currentColor"
                 strokeWidth="2"
-                className="hover:text-[#FFD700] cursor-pointer"
+               
               >
                 <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z" />
-              </svg>
+              </svg> */}
+              <Link href="https://x.com/rapha_homes">
+              <FaXTwitter  className="hover:text-[#FFD700] cursor-pointer"/>
+              </Link>
 
               {/* LinkedIn */}
               <svg
