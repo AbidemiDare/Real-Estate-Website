@@ -32,7 +32,7 @@ const Contact = () => {
 
   return (
     <section
-      className="scroll-mt-28 md:scroll-mt-24 w-full py-16 bg-white"
+      className="scroll-mt-20 md:scroll-mt-24 w-full py-16 bg-white"
       id="Contact"
     >
       {/* Heading */}

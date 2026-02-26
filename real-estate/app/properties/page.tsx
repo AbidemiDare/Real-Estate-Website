@@ -31,7 +31,7 @@ const propertiesData = [
 const Properties = () => {
   return (
     <section
-      className="scroll-mt-28 md:scroll-mt-24 w-full bg-[#ffffff]/95 py-16 px-4"
+      className="scroll-mt-20 md:scroll-mt-24 w-full bg-[#ffffff]/95 py-16 px-4"
       id="properties"
     >
       {/* Heading */}

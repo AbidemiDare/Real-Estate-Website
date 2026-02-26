@@ -1,4 +1,4 @@
-"use client";
+ "use client";
 
 import Image from "next/image";
 import React from "react";
@@ -8,7 +8,7 @@ const About = () => {
     <section>
       <div
         id="About"
-        className="scroll-mt-28 md:scroll-mt-24 w-full bg-white py-12 px-4"
+        className="scroll-mt-20 md:scroll-mt-24 w-full bg-white py-12 px-4"
       >
         <div className="mb-6 lg:mb-10">
           <h2 className="text-black text-center font-bold text-[24px]">
@@ -19,7 +19,7 @@ const About = () => {
 
         <div className="w-full lg:flex items-start justify-between lg:gap-x-12 lg:max-w-5xl mx-auto">
           <div className="mb-8 lg:mb-0">
-            <p className="text-black/80 leading-8 lg:leading-8 text-[16px] lg:text-[14px] lg:max-w-[500px]">
+            <p className="text-black/80 leading-8 lg:leading-8 text-[16px] lg:text-[14px] lg:max-w-125">
               Rapha Homes & Properties was built on a vision of excellence,
               trust, and a deep commitment to making real estate accessible for
               everyone. At the forefront of this vision is our founder and CEO,{" "}

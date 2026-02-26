@@ -33,7 +33,7 @@ const agentsData = [
 const Agents = () => {
   return (
     <section
-      className="scroll-mt-28 md:scroll-mt-24 w-full bg-white py-16 px-4"
+      className="scroll-mt-20 md:scroll-mt-24 w-full bg-white py-16 px-4"
       id="Agents"
     >
       {/* Heading */}
