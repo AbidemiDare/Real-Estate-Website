@@ -1,3 +1,5 @@
+"use client"
+
 import Image from "next/image";
 import Link from "next/link";
 import React, { useEffect, useState } from "react";
@@ -10,6 +12,7 @@ const Navbar = () => {
   const [showAuth, setShowAuth] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [active, setActive] = useState("");
+
 
   const removeNavHeader = () => {
     setShowNavHeader(false);
@@ -65,9 +68,10 @@ const Navbar = () => {
             <Image
               src="/rapha.jpg"
               alt="rapha logo"
-              width={120}
-              height={120}
-              className="cursor-pointer"
+              width={0}
+              height={0}
+              className="w-24 h-auto cursor-pointer"
+              sizes="100vw"
             />
           </Link>
 
@@ -104,7 +108,7 @@ const Navbar = () => {
         {/* Logo */}
         <div>
           <Link href="/">
-            <Image src="/rapha.jpg" alt="rapha logo" width={120} height={120} />
+            <Image src="/rapha.jpg" alt="rapha logo" width={0} height={0} className="w-24 h-auto" sizes="100vw"/>
           </Link>
         </div>
 

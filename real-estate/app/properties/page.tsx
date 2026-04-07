@@ -39,7 +39,7 @@ const Properties = () => {
         <h2 className="text-black text-center font-bold text-[28px]">
           Properties
         </h2>
-        <div className="w-[120px] h-[5px] rounded-full bg-black mx-auto"></div>
+        <div className="w-30 h-1.25 rounded-full bg-black mx-auto"></div>
 
         <p className="text-center text-gray-600 mt-4 max-w-lg mx-auto">
           Explore our top property listings, carefully selected to meet your
@@ -52,7 +52,7 @@ const Properties = () => {
         {propertiesData.map((property) => (
           <div
             key={property.id}
-            className="bg-white w-full max-w-[330px] rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden"
+            className="bg-white w-full max-w-82.5 rounded-xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden"
           >
             {/* Image */}
             <Image
@@ -60,7 +60,7 @@ const Properties = () => {
               alt={property.title}
               width={350}
               height={200}
-              className="w-full h-[200px] object-cover rounded-t-lg"
+              className="w-full h-50 object-cover rounded-t-lg"
             />
 
             {/* Content */}
