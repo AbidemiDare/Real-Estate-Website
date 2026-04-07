@@ -5,10 +5,10 @@ import { toast } from "react-toastify";
 const Contact = () => {
   const [result, setResult] = useState("");
 
-  const onSubmit = async (event) => {
+  const onSubmit = async (event : React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     setResult("Sending....");
-    const formData = new FormData(event.target);
+    const formData = new FormData(event.currentTarget);
 
     formData.append("access_key", "eeea3331-c061-448e-97a9-b2b9b64d96ec");
 
@@ -22,7 +22,7 @@ const Contact = () => {
     if (data.success) {
       setResult("");
       toast.success("Form Submiited Successfully");
-      event.target.reset();
+      event.currentTarget.reset();
     } else {
       console.log("Error", data);
       toast.error(data.message);
@@ -40,7 +40,7 @@ const Contact = () => {
         <h2 className="text-black text-center font-bold text-[28px]">
           Contact Us
         </h2>
-        <div className="w-[100px] h-[5px] rounded-full bg-black mx-auto"></div>
+        <div className="w-25 h-1.25 rounded-full bg-black mx-auto"></div>
 
         <p className="text-center text-gray-600 mt-4 max-w-lg mx-auto">
           Have questions, inquiries, or need support? Send us a message and our
@@ -49,7 +49,7 @@ const Contact = () => {
       </div>
 
       {/* Contact Section */}
-      <div className="w-full max-w-[340px] lg:max-w-6xl mx-auto flex flex-col lg:flex-row lg:items-start justify-between gap-y-12 lg:gap-x-20">
+      <div className="w-full max-w-85 lg:max-w-6xl mx-auto flex flex-col lg:flex-row lg:items-start justify-between gap-y-12 lg:gap-x-20">
         {/* Contact Details */}
         <div className="flex flex-col gap-y-10 w-full lg:w-[45%]">
           {/* Address */}
@@ -173,7 +173,7 @@ const Contact = () => {
 
             {/* Button */}
             <button
-              className="w-full mt-4 max-w-[220px] mx-auto text-[16px] font-medium cursor-pointer bg-[#FFD700] rounded-lg text-black px-4 py-3 h-14 
+              className="w-full mt-4 max-w-55 mx-auto text-[16px] font-medium cursor-pointer bg-[#FFD700] rounded-lg text-black px-4 py-3 h-14 
               hover:bg-[#e6c200] transition-all duration-200"
             >
               {result ? result : "Send Message"}
