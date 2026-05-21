@@ -6,7 +6,7 @@ import Link from "next/link";
 const Footer = () => {
   return (
     <>
-      <div className="w-full bg-black text-white">
+      <div className="bg-black text-white max-w-full">
         {/* MAIN FOOTER CONTENT */}
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 py-16 px-6">
           {/* Logo + Description */}
@@ -112,7 +112,8 @@ const Footer = () => {
 
             {/* Social Icons */}
             <div className="flex items-center gap-4 mt-6">
-              {/* Instagram */}
+              {/* Twitter */}
+              <Link href="https://instagram.com/raphahomesandproperties" target="_blank" rel="noopener noreferrer">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="26"
@@ -126,24 +127,15 @@ const Footer = () => {
                 <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
                 <circle cx="17.5" cy="6.5" r="1" />
               </svg>
+                </Link>
 
-              {/* Twitter */}
-              {/* <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="26"
-                height="26"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-               
-              >
-                <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z" />
-              </svg> */}
-              <Link href="https://x.com/rapha_homes">
+{/* Twitter */}
+              <Link href="https://x.com/rapha_homes" target="_blank" rel="noopener noreferrer">
               <FaXTwitter  className="hover:text-[#FFD700] cursor-pointer"/>
               </Link>
 
               {/* LinkedIn */}
+              <Link href="https://linkedin.com/company/rapha-homes" target="_blank" rel="noopener noreferrer">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 width="26"
@@ -152,11 +144,14 @@ const Footer = () => {
                 stroke="currentColor"
                 strokeWidth="2"
                 className="hover:text-[#FFD700] cursor-pointer"
-              >
+                >
                 <rect x="2" y="9" width="4" height="12" />
                 <circle cx="4" cy="4" r="2" />
                 <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
               </svg>
+                </Link>
+                {/* End of social icons */}
+
             </div>
           </div>
         </div>

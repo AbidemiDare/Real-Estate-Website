@@ -33,7 +33,7 @@ const agentsData = [
 const Agents = () => {
   return (
     <section
-      className="scroll-mt-20 md:scroll-mt-24 w-full bg-white py-16 px-4"
+      className="scroll-mt-20 overflow-visible md:scroll-mt-24 w-full bg-white py-16 px-4"
       id="Agents"
     >
       {/* Heading */}
@@ -50,11 +50,11 @@ const Agents = () => {
       </div>
 
       {/* Agents Grid */}
-      <div className="w-full flex flex-wrap justify-center gap-10 lg:gap-14 mx-auto lg:max-w-6xl">
+      <div className="grid grid-cols-1 gap-y-16 lg:w-6xl sm:grid-cols-2 lg:grid-cols-3 mx-auto items-stretch justify-items-center">
         {agentsData.map((agent) => (
           <div
             key={agent.id}
-            className="relative w-full max-w-[320px] bg-amber-100 p-6 pt-20 text-center rounded-xl shadow-lg hover:shadow-xl transition-all duration-300"
+            className="relative w-full h-full max-w-[320px] bg-amber-100 p-6 pt-20 text-center rounded-xl shadow-lg hover:shadow-xl transition-all duration-300"
           >
             {/* Floating Image */}
             <div className="absolute top-[-45px] left-1/2 transform -translate-x-1/2">

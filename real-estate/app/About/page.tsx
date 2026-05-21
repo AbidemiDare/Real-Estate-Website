@@ -17,8 +17,21 @@ const About = () => {
           <div className="w-25 h-1.25 rounded-full bg-black mx-auto"></div>
         </div>
 
+        
+        {/* Desktop Image */}
+          {/* CEO Image */}
+          <div className="lg:hidden mt-10 flex justify-center lg:justify-end">
+                       <Image
+              src="/ceo.jpg"
+              alt="ceo image"
+              width={360}
+              height={400}
+              className="object-top object-cover rounded-lg"
+            />
+          </div>
+
         <div className="w-full lg:flex items-start justify-between lg:gap-x-12 lg:max-w-5xl mx-auto">
-          <div className="mb-8 lg:mb-0">
+          <div className="mt-8 lg:mt-0">
             <p className="text-black/80 leading-8 lg:leading-8 text-[16px] lg:text-[14px] lg:max-w-125">
               Rapha Homes & Properties was built on a vision of excellence,
               trust, and a deep commitment to making real estate accessible for
@@ -26,7 +39,6 @@ const About = () => {
               <span className="font-semibold">Ibeh Paul</span> — a dedicated
               real estate professional with a passion for helping people make
               confident and rewarding property decisions.
-              {/* <br /> */}
               <br />
               With years of hands-on experience in property consultancy, sales,
               and investment advisory, Paul has earned a reputation for
@@ -35,13 +47,11 @@ const About = () => {
               of market trends, allowing Rapha Homes & Properties to deliver
               reliable solutions for families, individuals, and investors.
               <br />
-              {/* <br /> */}
               Under his guidance, Rapha Homes has grown into a brand known for
               professionalism, customer loyalty, and long-term value creation.
               Whether you are buying your dream home, renting comfortably, or
               investing wisely, Paul ensures every client receives a seamless
               and personalized experience.
-              {/* <br /> */}
               <br />
               <span className="italic font-medium">
                 “At Rapha Homes, we don’t just deliver properties — we create
@@ -54,14 +64,15 @@ const About = () => {
             </button>
           </div>
 
+{/* Desktop Image */}
           {/* CEO Image */}
-          <div className="">
+          <div className="hidden lg:block">
             <Image
               src="/ceo.jpg"
               alt="ceo image"
               width={360}
-              height={280}
-              className="lg:w-90 lg:h-100 object-cover rounded-lg"
+              height={400}
+              className="object-top object-cover rounded-2xl shadow-xl"
             />
           </div>
         </div>

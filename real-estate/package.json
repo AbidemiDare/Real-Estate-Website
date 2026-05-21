@@ -1,4 +1,4 @@
- {
+{
   "name": "real-estate",
   "version": "0.1.0",
   "private": true,
@@ -20,6 +20,7 @@
     "@types/node": "^20.19.23",
     "@types/react": "^19.2.2",
     "@types/react-dom": "^19",
+    "baseline-browser-mapping": "^2.10.29",
     "eslint": "^9",
     "eslint-config-next": "16.0.0",
     "tailwindcss": "^4",

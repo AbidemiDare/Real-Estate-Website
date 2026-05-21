@@ -3,6 +3,8 @@
 import Image from "next/image";
 import React from "react";
 // import { motion } from "framer-motion";
+import { useState, useEffect } from "react";
+import Preloader from "../components/Preloader";
 
 const propertiesData = [
   {
@@ -29,9 +31,22 @@ const propertiesData = [
 ];
 
 const Properties = () => {
+
+      const [loading, setLoading] = useState(true);
+
+      useEffect(() => {
+        const timer = setTimeout(() => 
+          setLoading(false), 2000
+        );
+
+        return () => clearTimeout(timer);
+      }, []);
+
+    if(loading)  return <Preloader/>
+
   return (
     <section
-      className="scroll-mt-20 md:scroll-mt-24 w-full bg-[#ffffff]/95 py-16 px-4"
+      className="scroll-mt-20 md:scroll-mt-24 w-full bg-[#ffffff]/95 pt-32 pb-16 px-4"
       id="properties"
     >
       {/* Heading */}

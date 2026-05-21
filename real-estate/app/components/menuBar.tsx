@@ -65,20 +65,7 @@ const MenuBar = ({ open, showMenu }: MenuProps) => {
                 </Link>
               </li>
             </div>
-            {/* End of about link */}
-            {/* Properties */}
-            <div>
-              <li>
-                <Link
-                  href="#properties"
-                  onClick={showMenu}
-                  className="text-[16px] font-semibold text-black"
-                >
-                  Properties
-                </Link>
-              </li>
-            </div>
-            {/* End of properties link */}
+            {/* End of about link */}           
             {/* Agents */}
             <div>
               <li>

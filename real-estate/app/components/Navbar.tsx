@@ -5,6 +5,7 @@ import Link from "next/link";
 import React, { useEffect, useState } from "react";
 import MenuBar from "./menuBar";
 import Register from "../auth/register/page";
+import { usePathname } from "next/navigation";
 
 const Navbar = () => {
   const [showNavHeader, setShowNavHeader] = useState(true);
@@ -13,6 +14,7 @@ const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
   const [active, setActive] = useState("");
 
+  const pathname = usePathname();
 
   const removeNavHeader = () => {
     setShowNavHeader(false);
@@ -99,7 +101,7 @@ const Navbar = () => {
 
       {/* Desktop Navigation links */}        
       <div
-        className={`w-full hidden lg:flex items-center justify-center gap-x-40 lg:fixed lg:top-0 lg:left-0 lg:right-0 lg:z-50 lg:bg-none ${
+        className={`w-full hidden lg:flex mx-auto items-center justify-center gap-x-40 lg:fixed lg:top-0 lg:left-0 lg:right-0 lg:z-50 lg:bg-none ${
           scrolled
           ? "lg:bg-black/90 lg:backdrop-blur-md shadow-md"
           : "bg-transparent"
@@ -115,12 +117,12 @@ const Navbar = () => {
         {/* Navigation links */}
         <nav>
           <ul className="flex items-center gap-x-9">
-          {["Home", "About", "properties", "Agents", "Contact"].map((item) => (
+          {["Home", "About", "Agents", "Contact"].map((item) => (
             <li key={item}>
               <Link
                 href={`#${item}`}
                 onClick={() => setActive(item)}
-                className={`text-white/50 hover:text-[#FFD700] text-[16px] font-medium transition duration-300 ease-in-out"
+                className={`text-[16px] font-medium transition duration-300 ease-in-out" ${pathname === "/properties" ? "opacity-0" : "opacity-100"}
                 ${active === item ? 'text-[#FFD700]' : "text-white/50 hover:text-[#FFD700]"} `}>
                 {item}
               </Link>
@@ -135,7 +137,7 @@ const Navbar = () => {
           className="bg-[#FFD700] hover:bg-[#FFD700]/90 cursor-pointer text-[#000000] px-3 h-16 w-40 rounded-[62px] py-2.5 hover:scale-105 transition duration-300 ease-in-out"
           onClick={displayAuthPage}
           >
-          Get started
+          Get Started
           </button>
           </div>
       </div>
