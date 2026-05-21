@@ -36,11 +36,11 @@ const Contact = () => {
     message: '',
   });
 
-  const handleChange = (e) => {
+  const handleChange = (e : React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement> ) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = (e : React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
 
     const { name, email, message } = formData;
@@ -67,7 +67,7 @@ const Contact = () => {
           <div className="w-24 h-1 bg-[#000000] rounded-full mx-auto mt-3"></div>
           <p className="text-gray-600 mt-4 max-w-xl mx-auto text-sm md:text-base">
             Have questions about properties or services? Reach out to us and
-            we'll get back to you as soon as possible.
+            we&apos;ll get back to you as soon as possible.
           </p>
         </div>
 
