@@ -19,7 +19,7 @@ const MenuBar = ({ open, showMenu }: MenuProps) => {
          }`}
       ></div>
 
-      <div className="min-h-screen fixed top-0 right-0 w-[75%] max-w-[300px] bg-[#ffffff] shadow-xl transition-transform z-50 text-black ease-in-out duration-300 animate-fadeIn">
+      <div className="min-h-screen fixed top-0 right-0 w-[75%] max-w-75 bg-[#ffffff] shadow-xl transition-transform z-50 text-black ease-in-out duration-300 animate-fadeIn">
         <button className="absolute top-5 right-5" onClick={showMenu}>
           <svg
             xmlns="http://www.w3.org/2000/svg"

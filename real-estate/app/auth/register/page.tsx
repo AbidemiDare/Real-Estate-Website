@@ -13,7 +13,7 @@ const Register = ({ showAuth, displayAuthPage }: RegisterProps) => {
   const [activeTab, setActiveTab] = useState("Login");
   const [direction, setDirection] = useState("right");
 
-  const handleTabSwitch = (tab : 'signup' | 'signin') => {
+  const handleTabSwitch = (tab : 'Login' | 'signup') => {
     if (tab === activeTab) return;
 
     setDirection(tab === "signup" ? "left" : "right");
